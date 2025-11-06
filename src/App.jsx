@@ -130,7 +130,7 @@ function App() {
   function handleExportCurrentAsText() {
     console.log('Exporting as text...', { messagesCount: messages.length });
     const currentSession = chatSessions.find(s => s.id === currentSessionId);
-    const title = currentSession?.title || "NeuroAI Chat";
+    const title = currentSession?.title || "BrightBuddy Chat";
     exportAsText(messages, title);
   }
 
@@ -141,7 +141,7 @@ function App() {
       return;
     }
     const currentSession = chatSessions.find(s => s.id === currentSessionId);
-    const title = currentSession?.title || "NeuroAI Chat";
+    const title = currentSession?.title || "BrightBuddy Chat";
     const success = exportAsPDF(messages, title);
     if (success) {
       console.log('PDF export completed successfully');
@@ -217,8 +217,8 @@ function App() {
           <header className={styles.Header}>
             <div className={styles.headerLeft}>
               <div className={styles.logo}>
-                <img src="/logo.png" alt="NeuroAI" />
-                <span className={styles.logoText}>NeuroAI</span>
+                <img src="/logo.png" alt="BrightBuddy" />
+                <span className={styles.logoText}>BrightBuddy</span>
               </div>
             </div>
             <div className={styles.headerRight}>

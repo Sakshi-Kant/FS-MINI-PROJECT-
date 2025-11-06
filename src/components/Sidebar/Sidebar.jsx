@@ -21,11 +21,11 @@ export function Sidebar({ isOpen, toggleSidebar, startNewChat }) {
       
       <div className={styles.userProfile}>
         <div className={styles.avatar}>
-          <img src="/chat-bot.png" alt="Bot" />
+          <img src="/logo.png" alt="BrightBuddy logo" className={styles.logo} />
         </div>
         {isOpen && (
           <div className={styles.username}>
-            <strong>NeuroAI</strong>
+            <strong>BrightBuddy</strong>
           </div>
         )}
       </div>

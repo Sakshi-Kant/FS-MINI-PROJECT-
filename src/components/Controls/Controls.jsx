@@ -143,7 +143,7 @@ export function Controls({ isDisabled = false, isGenerating = false, onSend, onS
       {/* Main Input Area */}
       <div className={styles.inputSection}>
         <div className={styles.TextAreaContainer}>
-          {/* Attachment Button */}
+          {/* Attachment Button
           <button
             className={styles.attachmentButton}
             onClick={handleAttachment}
@@ -151,7 +151,7 @@ export function Controls({ isDisabled = false, isGenerating = false, onSend, onS
             title="Attach file"
           >
             <AttachmentIcon />
-          </button>
+          </button> */}
 
           {/* Text Input */}
           <TextareaAutosize

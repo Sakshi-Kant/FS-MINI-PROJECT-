@@ -7,7 +7,7 @@ const UserAvatar = () => (
   <div className={styles.userAvatar}>
     <div className={styles.avatarBorder}>
       <img
-        src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face"
+        src="https://images.unsplash.com/vector-1738312097380-45562da00459?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=880"
         alt="User"
       />
     </div>
@@ -17,7 +17,7 @@ const UserAvatar = () => (
 const BotAvatar = ({ isTyping }) => (
   <div className={`${styles.botAvatar} ${isTyping ? styles.typing : ""}`}>
     <div className={styles.avatarBorder}>
-      <img src="/logo.png" alt="NeuroAI" />
+      <img src="/logo.png" alt="BrightBuddy" />
     </div>
   </div>
 );
@@ -79,7 +79,7 @@ const WELCOME_MESSAGES = [
   {
     role: "assistant",
     content:
-      "# Welcome to NeuroAI! 🌟\n\nI'm your AI companion, here to help you with conversations, questions, and support. I'm designed to:\n\n✨ **Listen** - Share your thoughts and feelings\n🧠 **Analyze** - Help you work through complex problems\n💡 **Suggest** - Provide insights and recommendations\n🎯 **Focus** - Keep conversations productive and meaningful\n\nHow can I assist you today?",
+      "# Welcome to BrightBuddy ! 🌟\n\nI'm your AI companion, here to help you with conversations, questions, and support. I'm designed to:\n\n✨ **Listen** - Share your thoughts and feelings\n🧠 **Analyze** - Help you work through complex problems\n💡 **Suggest** - Provide insights and recommendations\n🎯 **Focus** - Keep conversations productive and meaningful\n\nHow can I assist you today?",
   },
 ];
 

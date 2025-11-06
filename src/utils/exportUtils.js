@@ -1,7 +1,7 @@
 import jsPDF from 'jspdf';
 
 // Export conversation as text file
-export function exportAsText(messages, sessionTitle = "NeuroAI Chat") {
+export function exportAsText(messages, sessionTitle = "BrightBuddy Chat") {
   try {
     let content = `${sessionTitle}\n`;
     content += `Export Date: ${new Date().toLocaleString()}\n`;
@@ -9,7 +9,7 @@ export function exportAsText(messages, sessionTitle = "NeuroAI Chat") {
 
     messages.forEach((message, index) => {
       const role = message.role === 'user' ? 'You' : 
-                   message.role === 'assistant' ? 'NeuroAI' : 'System';
+                   message.role === 'assistant' ? 'BrightBuddy' : 'System';
       
       content += `[${role}]\n`;
       content += `${message.content}\n\n`;
@@ -38,7 +38,7 @@ export function exportAsText(messages, sessionTitle = "NeuroAI Chat") {
 }
 
 // Export conversation as PDF
-export function exportAsPDF(messages, sessionTitle = "NeuroAI Chat") {
+export function exportAsPDF(messages, sessionTitle = "BrightBuddy Chat") {
   try {
     console.log('Starting PDF export...', { messages: messages.length, title: sessionTitle });
     
@@ -63,7 +63,7 @@ export function exportAsPDF(messages, sessionTitle = "NeuroAI Chat") {
     // Add messages
     messages.forEach((message, index) => {
       const role = message.role === 'user' ? 'You' : 
-                   message.role === 'assistant' ? 'NeuroAI' : 'System';
+                   message.role === 'assistant' ? 'BrightBuddy' : 'System';
       
       // Check if we need a new page
       if (y > pageHeight - 40) {

@@ -51,7 +51,6 @@
 .headerLeft {
   display: flex;
   align-items: center;
-  gap: 16px;
 }
 
 .menuButton {
@@ -89,23 +88,26 @@
 .logo {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
 }
 
 .logo img {
-  width: 36px;
-  height: 36px;
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  min-height: 40px;
+  object-fit: contain;
   border-radius: 8px;
-  object-fit: cover;
 }
 
 .logoText {
-  font-size: 20px;
+  font-size: 1.5rem;
   font-weight: 700;
-  background: linear-gradient(45deg, #7c3aed, #3b82f6);
+  background: linear-gradient(135deg, #7c3aed 0%, #3b82f6 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
+  letter-spacing: -0.02em;
 }
 
 .headerRight {
